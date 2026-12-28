@@ -70,7 +70,7 @@ services:
   # Opcional: CPU y memoria del contenedor bajo prueba. Necesita un host Linux con Docker
   # (en Docker Desktop de Windows/Mac solo funciona de forma parcial).
   cadvisor:
-    image: ghcr.io/google/cadvisor:v0.61.1
+    image: ghcr.io/google/cadvisor:v0.62.0
     profiles: [cadvisor]
     privileged: true
     devices:
